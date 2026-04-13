@@ -1,0 +1,9 @@
+- [x] Add GameState
+- [x] Add proffesions
+- [x] Look up include/exclude
+- [x] Look up how to link 
+- [ ] Setup API
+- [x] Create some kind of GameState in which will be stored variables such as money, level, items etc. - getters & setters
+- [ ] Create screens for every in-game class you want to have (mining, combat, woodcuting whatever you want)
+- [ ] Think of way to change game difficulty based on API response (rain, snow, other possible weather) 
+    - it will be probably some "if (weathercode = [WEATHERCODE]) then some shit"

@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "abcec84ab1093336",
+    "type": "split",
+    "children": [
+      {
+        "id": "558d46c1020708e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "61142d7f6e479f11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fuck niggas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fuck niggas"
+            }
+          },
+          {
+            "id": "00b77e364ae2fd6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Semester Project Basic Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Semester Project Basic Notes"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "476026852c3e5fbf",
+    "type": "split",
+    "children": [
+      {
+        "id": "18735a776d993a42",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "daae72ebd32d5207",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4014c6afe6968492",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "61c8bf1db3ffa2c9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fb54048d250fa7ac",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c96367a5c01b227",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc069922bcac83e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "programing project second half.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for programing project second half"
+            }
+          },
+          {
+            "id": "a475d1848133e39c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "programing project second half.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from programing project second half"
+            }
+          },
+          {
+            "id": "94d16d5289ef04de",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "76fcdc2c1dd55756",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "programing project second half.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of programing project second half"
+            }
+          },
+          {
+            "id": "fa6213acd615371b",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "00b77e364ae2fd6c",
+  "lastOpenFiles": [
+    "Fuck niggas.md",
+    "Semester Project Basic Notes.md",
+    "Learning mobile control for Eurogreen.md",
+    "Unity project.md",
+    "Programing project second half.md"
+  ]
+}
